@@ -1,8 +1,20 @@
 ## ABOUT OUR Team
 - 김윤호
+  - 소프트웨어학과 16학번
+  - github : github.com/rladbsgh7586
+  - E-mail : rladbsgh7586@gmail.com
 - 설채은
+  - 소프트웨어학과 18학번
+  - github : github.com/SeolChaeEun
+  - E-mail : eun00467@gmail.com
 - 성주용 
+  - 인공지능융합전공 18학번
+  - github : github.com/tmznwnel
+  - E-mail : sungjuyong00@gmail.com
 - 윤소희
+  - 소프트웨어학과 18학번
+  - github : github.com/skkusohee
+  - E-mail : a41152271@gmail.com
 - 이산하
   - 소프트웨어학과 18학번
   - github: github.com/Ehqht
