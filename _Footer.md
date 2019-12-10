@@ -1,1 +1,1 @@
-Team Page: https://github.com/19-2-SKKU-OSS/2019-2-OSS-L1
+Team Page: https://19-2-skku-oss.github.io/2019-2-OSS-L1/
